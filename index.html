@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>AI Waste Sorting</title>
+
+  <link rel="stylesheet" href="./css/style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  
+
+</head>
+<body>
+
+  <div class="app">
+
+    <div class="sidebar">
+      <h1>♻ Smart Waste</h1>
+
+      <div class="status-card">
+        <span id="backendText">Đang khởi tạo AI...</span>
+      </div>
+
+      <div class="prediction-card">
+        <h2>Kết quả AI</h2>
+        <div id="resultName">---</div>
+        <div id="resultConfidence">0%</div>
+        <div id="categoryText">---</div>
+        <div id="instructionText">
+          ---
+        </div>
+
+      </div>
+    </div>
+
+    <div class="content">
+
+      <div class="camera-card" id="cameraContainer"></div>
+
+    </div>
+
+  </div>
+
+  <script type="module" src="./js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+</body>
+</html>
